@@ -1,0 +1,245 @@
+/* ========================================
+   ESTILOS GLOBALES - TEMA CAFETERÍA
+   ======================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Paleta de colores - Tema restaurante vibrante */
+:root {
+    --color-primary: #FF5252;      /* Rojo principal */
+    --color-secondary: #2196F3;    /* Azul botones */
+    --color-accent: #00AA00;       /* Verde tablas */
+    --color-dark: #333333;         /* Gris oscuro */
+    --color-light: #FFFFFF;        /* Blanco */
+    --color-success: #00AA00;      /* Verde éxito */
+    --color-danger: #FF5252;       /* Rojo peligro */
+    --color-text: #333333;
+    --color-text-light: #FFFFFF;
+    --transition: all 0.3s ease;
+}
+
+body {
+    background: linear-gradient(135deg, #D9C7A8 0%, #C9B898 100%);
+    color: var(--color-text);
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: var(--color-dark);
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+h1 {
+    font-size: 3rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+h3 {
+    color: var(--color-text-light);
+    font-size: 1.5rem;
+}
+
+/* ========================================
+   FORMULARIOS Y ENTRADA DE DATOS
+   ======================================== */
+
+.index {
+    width: min(90%, 500px);
+    margin: 3rem auto;
+    padding: 3rem 2rem;
+    border-radius: 20px;
+    background: linear-gradient(135deg, #2196F3 0%, #1976D2 100%);
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+    color: var(--color-text-light);
+    animation: slideIn 0.5s ease;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    width: 100%;
+}
+
+label {
+    color: var(--color-text-light);
+    font-size: 1.1rem;
+    font-weight: 600;
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+input[type="date"],
+textarea,
+select {
+    width: 100%;
+    padding: 1rem 1.2rem;
+    border: 2px solid var(--color-secondary);
+    border-radius: 10px;
+    background-color: rgba(255, 255, 255, 0.95);
+    color: var(--color-text);
+    font-size: 1rem;
+    transition: var(--transition);
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus,
+input[type="number"]:focus,
+input[type="date"]:focus,
+textarea:focus,
+select:focus {
+    outline: none;
+    border-color: var(--color-secondary);
+    box-shadow: 0 0 10px rgba(33, 150, 243, 0.3);
+    transform: translateY(-2px);
+}
+
+textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+/* ========================================
+   BOTONES
+   ======================================== */
+
+.but,
+button,
+input[type="button"],
+input[type="submit"] {
+    padding: 1rem 2rem;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: var(--transition);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    background: linear-gradient(135deg, #2196F3 0%, #1976D2 100%);
+    color: var(--color-text-light);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.but:hover,
+button:hover,
+input[type="button"]:hover,
+input[type="submit"]:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+.but:active,
+button:active,
+input[type="button"]:active,
+input[type="submit"]:active {
+    transform: translateY(-1px);
+}
+
+/* Variantes de botones */
+
+.but.danger,
+.bot {
+    background: linear-gradient(135deg, #FF5252 0%, #D32F2F 100%);
+}
+
+.but.warning,
+.mid {
+    background: linear-gradient(135deg, #FFA726 0%, #F57C00 100%);
+    color: var(--color-light);
+}
+
+.but.secondary,
+.agr {
+    background: linear-gradient(135deg, #00AA00 0%, #00AA00 100%);
+}
+
+/* ========================================
+   LOGO Y IMAGENES
+   ======================================== */
+
+.logo {
+    width: min(100%, 250px);
+    height: auto;
+    display: block;
+    object-fit: cover;
+    border-radius: 50%;
+    margin: 1rem auto;
+    border: 5px solid var(--color-secondary);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+    transition: var(--transition);
+}
+
+.logo:hover {
+    transform: scale(1.05) rotate(2deg);
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.3);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* ========================================
+   TEXTOS Y TIPOGRAFÍA
+   ======================================== */
+
+p {
+    margin-bottom: 1rem;
+    font-size: 1rem;
+    line-height: 1.8;
+}
+
+a {
+    color: var(--color-primary);
+    text-decoration: none;
+    font-weight: 600;
+    transition: var(--transition);
+    border-bottom: 2px solid transparent;
+}
+
+a:hover {
+    color: var(--color-accent);
+    border-bottom-color: var(--color-accent);
+}
+
+/* ========================================
+   UTILIDADES
+   ======================================== */
+
+.textito {
+    color: var(--color-text);
+}
+
+center {
+    display: block;
+    text-align: center;
+}

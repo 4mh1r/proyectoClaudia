@@ -1,0 +1,187 @@
+╔═══════════════════════════════════════════════════════════════════════════════╗
+║               ✅ TABLA PEDIDOS CORREGIDA - COLSPAN AJUSTADO                   ║
+╚═══════════════════════════════════════════════════════════════════════════════╝
+
+CORRECCIÓN EN PEDIDO.PHP
+═══════════════════════════════════════════════════════════════════════════════
+
+Se corrigieron los valores de colspan en la tabla de Pedidos para que coincida
+exactamente con el número de columnas reales (9 en lugar de 10).
+
+═══════════════════════════════════════════════════════════════════════════════
+
+ESTRUCTURA DE TABLA PEDIDOS
+═══════════════════════════════════════════════════════════════════════════════
+
+Columnas totales: 9
+
+1. Id pedido
+2. Pedido
+3. Mesa
+4. Cliente
+5. Mesero
+6. Cantidad
+7. Total
+8. Generar (Recibo - Naranja)
+9. Eliminar (Rojo)
+
+═══════════════════════════════════════════════════════════════════════════════
+
+CAMBIOS REALIZADOS EN PEDIDO.PHP
+═══════════════════════════════════════════════════════════════════════════════
+
+✅ Encabezado (thead):
+   ANTES: <th colspan="10">Pedidos</th>
+   AHORA: <th colspan="9">Pedidos</th>
+
+✅ Botón Agregar (tbody):
+   ANTES: <td colspan="10">
+   AHORA: <td colspan="9">
+
+✅ Clase de botón Recibo:
+   MANTIENE: class="mid" (Naranja - #FFA726)
+   TEXTO: "Recibo"
+
+═══════════════════════════════════════════════════════════════════════════════
+
+COLORES DE BOTONES EN PEDIDOS
+═══════════════════════════════════════════════════════════════════════════════
+
+Botón RECIBO:
+├─ Clase: .mid
+├─ Color: Naranja (#FFA726 → #F57C00 gradiente)
+├─ Texto: Blanco
+└─ Hover: Elevación + sombra naranja
+
+Botón ELIMINAR:
+├─ Clase: .bot
+├─ Color: Rojo (#FF5252 → #D32F2F gradiente)
+├─ Texto: Blanco
+└─ Hover: Elevación + sombra roja
+
+═══════════════════════════════════════════════════════════════════════════════
+
+ESTRUCTURA VISUAL PEDIDOS
+═══════════════════════════════════════════════════════════════════════════════
+
+ANTES (Incorrecto - colspan="10"):
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ Pedidos ← colspan="10" (demasiado ancho)                                      │
+├────────┬────────┬──────┬────────┬────────┬──────┬───────┬─────────┬─────────┤
+│ Id     │ Pedido │ Mesa │ Cliente│ Mesero │ Cant │ Total │Generar  │Eliminar │
+├────────┼────────┼──────┼────────┼────────┼──────┼───────┼─────────┼─────────┤
+│ 28     │Platill │  2   │Gabriel │ Blas   │  1   │  40   │[🟠Recib]│[🔴Elim] │
+└────────┴────────┴──────┴────────┴────────┴──────┴───────┴─────────┴─────────┘
+
+DESPUÉS (Correcto - colspan="9"):
+┌────────────────────────────────────────────────────────────────────────────┐
+│ Pedidos ← colspan="9" (correcto)                                            │
+├────────┬────────┬──────┬────────┬────────┬──────┬───────┬────────┬────────┤
+│ Id     │ Pedido │ Mesa │ Client │ Mesero │ Cant │ Total │Generar │Eliminar│
+├────────┼────────┼──────┼────────┼────────┼──────┼───────┼────────┼────────┤
+│ 28     │Platill │  2   │Gabriel │ Blas   │  1   │  40   │[RECIBO]│[ELIM]  │
+└────────┴────────┴──────┴────────┴────────┴──────┴───────┴────────┴────────┘
+
+═══════════════════════════════════════════════════════════════════════════════
+
+VERIFICACIÓN DE COLUMNAS
+═══════════════════════════════════════════════════════════════════════════════
+
+Conteo manual en Pedido.php:
+
+<tr>
+  <th>Id pedido</th>              ← 1
+  <th>Pedido</th>                 ← 2
+  <th>Mesa</th>                   ← 3
+  <th>Cliente</th>                ← 4
+  <th>Mesero</th>                 ← 5
+  <th>Cantidad</th>               ← 6
+  <th>Total</th>                  ← 7
+  <th class="but">Generar</th>    ← 8
+  <th class="eli">Eliminar</th>   ← 9
+</tr>
+
+TOTAL = 9 columnas ✅
+
+═══════════════════════════════════════════════════════════════════════════════
+
+TABLA RESUMEN - TODAS LAS TABLAS CORREGIDAS
+═══════════════════════════════════════════════════════════════════════════════
+
+Archivo              │ Columnas │ Colspan │ Estado
+─────────────────────┼──────────┼─────────┼────────────
+Mesa.php             │    4     │   4     │ ✅ CORRECTO
+AlimentoMenu.php     │    5     │   5     │ ✅ CORRECTO
+Cliente.php          │    5     │   5     │ ✅ CORRECTO
+Personal.php         │    7     │   7     │ ✅ CORRECTO
+Pedido.php           │    9     │   9     │ ✅ CORRECTO
+
+═══════════════════════════════════════════════════════════════════════════════
+
+BOTONES EN PEDIDOS - COLORES FINALES
+═══════════════════════════════════════════════════════════════════════════════
+
+🟠 RECIBO (Naranja)
+   ├─ Gradiente: #FFA726 → #F57C00
+   ├─ Texto: Blanco
+   ├─ Clase: .mid
+   └─ Hover: Eleva 3px + sombra naranja
+
+🔴 ELIMINAR (Rojo)
+   ├─ Gradiente: #FF5252 → #D32F2F
+   ├─ Texto: Blanco
+   ├─ Clase: .bot
+   └─ Hover: Eleva 3px + sombra roja
+
+═══════════════════════════════════════════════════════════════════════════════
+
+ESTRUCTURA PHP CORRECTA
+═══════════════════════════════════════════════════════════════════════════════
+
+<thead>
+    <tr>
+        <th colspan="9">Pedidos</th>  ✅ Correcto
+    </tr>
+</thead>
+<tbody>
+    <tr>
+        <th>Id pedido</th>
+        <th>Pedido</th>
+        <th>Mesa</th>
+        <th>Cliente</th>
+        <th>Mesero</th>
+        <th>Cantidad</th>
+        <th>Total</th>
+        <th class="but">Generar</th>
+        <th class="eli">Eliminar</th>
+    </tr>
+    <!-- Filas de datos -->
+    <tr>
+        <td colspan="9">
+            <a href="Agregar_pedido.php" class="but">Agregar pedido</a>
+        </td>  ✅ Correcto
+    </tr>
+</tbody>
+
+═══════════════════════════════════════════════════════════════════════════════
+
+✨ RESULTADO FINAL
+
+✅ Tabla Pedidos con 9 columnas correctas
+✅ Colspan="9" en encabezado y botón Agregar
+✅ Botón RECIBO en naranja (#FFA726)
+✅ Botón ELIMINAR en rojo (#FF5252)
+✅ Perfectamente alineado y organizado
+✅ Tabla completa lista para usar
+
+═══════════════════════════════════════════════════════════════════════════════
+
+TODAS LAS TABLAS ESTÁN AHORA CORRECTAMENTE AJUSTADAS ✅
+
+Mesa.php           → 4 columnas ✅
+AlimentoMenu.php   → 5 columnas ✅
+Cliente.php        → 5 columnas ✅
+Personal.php       → 7 columnas ✅
+Pedido.php         → 9 columnas ✅
+
+═══════════════════════════════════════════════════════════════════════════════

@@ -1,0 +1,384 @@
+/* ========================================
+   ESTILOS DE DECORACIÓN - TEMA CAFETERÍA
+   ======================================== */
+
+:root {
+    --color-primary: #FF5252;
+    --color-secondary: #2196F3;
+    --color-accent: #00AA00;
+    --color-dark: #333333;
+    --color-light: #FFFFFF;
+    --color-success: #00AA00;
+    --color-danger: #FF5252;
+    --color-text: #333333;
+    --color-text-light: #FFFFFF;
+    --transition: all 0.3s ease;
+}
+
+/* ========================================
+   NAVEGACIÓN
+   ======================================== */
+
+nav {
+    background: linear-gradient(135deg, #FF5252 0%, #D32F2F 100%);
+    padding: 1rem 2rem;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+nav a {
+    color: var(--color-text-light);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.1rem;
+    padding: 0.8rem 1.5rem;
+    border-radius: 8px;
+    transition: var(--transition);
+    border-bottom: 3px solid transparent;
+}
+
+nav a:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    border-bottom-color: var(--color-secondary);
+    transform: translateY(-2px);
+}
+
+nav a.active {
+    background-color: var(--color-secondary);
+    color: var(--color-text-light);
+}
+
+.a {
+    text-decoration: none;
+    font-weight: 600;
+    color: var(--color-text-light);
+    padding: 0.8rem 1.5rem;
+    background: linear-gradient(135deg, #2196F3 0%, #1976D2 100%);
+    border-radius: 8px;
+    transition: var(--transition);
+    display: inline-block;
+}
+
+.a:hover {
+    background: linear-gradient(135deg, #1976D2 0%, #1565C0 100%);
+    color: var(--color-text-light);
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* ========================================
+   ENCABEZADOS
+   ======================================== */
+
+h1 {
+    background: linear-gradient(135deg, #FF5252 0%, #D32F2F 100%);
+    color: var(--color-text-light);
+    width: fit-content;
+    margin: 1.5rem auto;
+    padding: 1.5rem 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+/* ========================================
+   TABLAS
+   ======================================== */
+
+table {
+    width: 90%;
+    margin: 2rem auto;
+    background: #3d3d3d;
+    color: var(--color-text-light);
+    text-align: center;
+    border-collapse: collapse;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.tablo {
+    width: 90%;
+    margin: 2rem auto;
+    background: #3d3d3d;
+    color: var(--color-text-light);
+    text-align: center;
+    border-collapse: collapse;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+th {
+    font-weight: 600;
+    font-size: 1.1rem;
+    padding: 1rem 1.2rem;
+    background: #4a4a4a;
+    border-bottom: 2px solid #555555;
+    border-right: 1px solid #555555;
+    color: var(--color-text-light);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    vertical-align: middle;
+    text-align: center;
+    display: table-cell;
+}
+
+/* Encabezados en thead */
+thead th {
+    padding: 1.2rem;
+}
+
+/* Encabezados dentro de tbody (fila de etiquetas) */
+tbody tr:first-child th {
+    padding: 1rem 0.8rem;
+    font-size: 1rem;
+    background: #4a4a4a;
+    display: table-cell;
+}
+
+/* Encabezados específicos para columnas de botones */
+tbody tr:first-child th.mod,
+tbody tr:first-child th.eli {
+    width: auto;
+    padding: 1rem 0.5rem;
+}
+
+td {
+    font-weight: 400;
+    font-size: 1rem;
+    padding: 1rem 1.2rem;
+    border-bottom: 1px solid #555555;
+    border-right: 1px solid #555555;
+    transition: var(--transition);
+    vertical-align: middle;
+    text-align: center;
+    background: #3d3d3d;
+    color: var(--color-text-light);
+    display: table-cell;
+}
+
+tr:hover {
+    background-color: rgba(33, 150, 243, 0.05);
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+/* ========================================
+   ETIQUETAS (LABELS)
+   ======================================== */
+
+label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: var(--color-text);
+    font-weight: 600;
+    font-size: 1rem;
+    background: linear-gradient(135deg, #2196F3 0%, #1976D2 100%);
+    color: var(--color-text-light);
+    padding: 0.8rem 1rem;
+    border-radius: 8px;
+    border: 2px solid transparent;
+}
+
+/* ========================================
+   CONTENEDOR TBL
+   ======================================== */
+
+.tbl {
+    width: 90%;
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 2rem;
+    border-radius: 15px;
+    background: linear-gradient(135deg, #FFFFFF 0%, #F0F0F0 100%);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+/* ========================================
+   BLOQUE
+   ======================================== */
+
+.bloque {
+    background: linear-gradient(135deg, #2196F3 0%, #1976D2 100%);
+    color: var(--color-text-light);
+    font-weight: 600;
+    font-size: 1.1rem;
+    padding: 1rem 1.5rem;
+    border-radius: 8px;
+    border-left: 5px solid var(--color-secondary);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* ========================================
+   BOTONES DE ACCIÓN
+   ======================================== */
+
+.but,
+.bot,
+.eli,
+.mod,
+.mid,
+.agr {
+    padding: 0.8rem 1.5rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: var(--transition);
+    text-decoration: none;
+    display: inline-block;
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.but {
+    background: linear-gradient(135deg, #2196F3 0%, #1976D2 100%);
+    color: var(--color-text-light);
+}
+
+.but:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(33, 150, 243, 0.3);
+}
+
+.bot,
+.eli {
+    background: linear-gradient(135deg, #FF5252 0%, #D32F2F 100%);
+    color: var(--color-text-light);
+}
+
+.bot:hover,
+.eli:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(255, 82, 82, 0.3);
+}
+
+.mod {
+    background: linear-gradient(135deg, #90EE90 0%, #7FD87F 100%);
+    color: #333333;
+}
+
+.mod:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(144, 238, 144, 0.3);
+}
+
+.mid {
+    background: linear-gradient(135deg, #FFA726 0%, #F57C00 100%);
+    color: var(--color-text-light);
+}
+
+.mid:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(255, 167, 38, 0.3);
+}
+
+.agr {
+    background: linear-gradient(135deg, #90EE90 0%, #7FD87F 100%);
+    color: #333333;
+}
+
+.agr:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(160, 130, 109, 0.3);
+}
+
+/* ========================================
+   ALINEACIÓN DE BOTONES EN TABLAS
+   ======================================== */
+
+/* Tabla con estructura fija */
+table {
+    table-layout: fixed;
+    width: 90%;
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+/* Alineación de todas las filas */
+tr {
+    display: table-row;
+}
+
+/* Alineación de todas las celdas */
+td, th {
+    vertical-align: middle;
+    text-align: center;
+    word-wrap: break-word;
+    display: table-cell;
+}
+
+/* Celdas de datos normales */
+td {
+    padding: 1rem 1.2rem;
+}
+
+/* Celdas específicas para botones - últimas 2 columnas */
+td:nth-child(4),
+td:nth-child(5) {
+    padding: 0.8rem 0.5rem;
+    text-align: center;
+}
+
+/* Primera fila de encabezados (dentro de tbody) */
+tbody > tr:first-child {
+    background: #4a4a4a;
+    display: table-row;
+    height: auto;
+}
+
+tbody > tr:first-child th {
+    background: #4a4a4a;
+    color: white;
+    padding: 0.8rem 1rem;
+    font-size: 1rem;
+    border-right: 1px solid #555555;
+    display: table-cell;
+    height: auto;
+}
+
+/* Botones dentro de celdas */
+td .but,
+td .bot,
+td .mod,
+td .eli,
+td a.but,
+td a.bot,
+td a.mod,
+td a.eli {
+    display: inline-block;
+    width: 120px;
+    padding: 0.7rem 1rem;
+    text-align: center;
+    margin: 0.3rem 0.2rem;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+}
+
+/* Filas de datos */
+tbody > tr:not(:first-child) {
+    border-bottom: 1px solid #555555;
+    display: table-row;
+    height: auto;
+}
+
+tbody > tr:not(:first-child):hover {
+    background-color: rgba(0, 0, 0, 0.2);
+}
+
+/* Asegurar que tbody > tr:first-child no tenga hover */
+tbody > tr:first-child:hover {
+    background-color: inherit;
+}
+

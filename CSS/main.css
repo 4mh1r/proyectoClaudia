@@ -1,0 +1,107 @@
+/* ========================================
+   MAIN CSS - IMPORTACIONES CENTRALIZADAS
+   ======================================== */
+
+/* Importar todos los archivos CSS */
+@import url('style.css');
+@import url('Decoracion.css');
+@import url('menu.css');
+@import url('slide.css');
+@import url('componentes.css');
+@import url('Claroscuro.css');
+
+/* Asegurar que se apliquen estilos globales */
+:root {
+    --color-primary: #6F4E37;
+    --color-secondary: #A0826D;
+    --color-accent: #D4A574;
+    --color-dark: #2C1810;
+    --color-light: #F5E6D3;
+    --color-success: #6B8E23;
+    --color-danger: #C1440E;
+    --color-text: #2C1810;
+    --color-text-light: #FFFFFF;
+    --transition: all 0.3s ease;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+/* ========================================
+   ESTILOS GENERALES
+   ======================================== */
+
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+section {
+    margin: 2rem 0;
+}
+
+footer {
+    background: linear-gradient(135deg, #6F4E37 0%, #5A3E2B 100%);
+    color: var(--color-text-light);
+    text-align: center;
+    padding: 2rem;
+    margin-top: 3rem;
+    box-shadow: 0 -4px 15px rgba(0, 0, 0, 0.1);
+}
+
+footer a {
+    color: var(--color-accent);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* ========================================
+   SCROLLBAR PERSONALIZADA
+   ======================================== */
+
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--color-primary);
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--color-dark);
+}
+
+/* ========================================
+   SELECCIÓN DE TEXTO
+   ======================================== */
+
+::selection {
+    background-color: var(--color-primary);
+    color: var(--color-text-light);
+}
+
+::-moz-selection {
+    background-color: var(--color-primary);
+    color: var(--color-text-light);
+}
